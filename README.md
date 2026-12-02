@@ -8,10 +8,13 @@ I hold a French Technological Baccalaureate in Industrial Sciences and Sustainab
 
 My vibecoded commits are made on the [ui-kozeki](https://github.com/ui-kozeki) account. The MiPSR account is 100% human now.
 
+## Software I maintain
+
+- [Super Simple Defaults](https://github.com/MiPSR/super-simple-defaults)
+
 ## WIP
 
-- [Super Simple Defaults](https://github.com/MiPSR/super-simple-defaults) - 95% done.
-- [Super Simple wlr-randr GUI](https://github.com/MiPSR/super-simple-wlr-randr-gui) - 70% done.
+- [Super Simple wlr-randr GUI](https://github.com/MiPSR/super-simple-wlr-randr-gui) - 90% done.
 
 And more to come?
 
